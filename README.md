@@ -56,8 +56,10 @@ Visible defects (chipping / cracks / particles) : Prime-grade reference wafer; l
 
 Storage method : Stored in a clean, closed wafer cassette/container in a controlled clean environment
 
-Output to be attached
-image image
+## Output to be attached
+<img width="540" height="450" alt="image" src="https://github.com/user-attachments/assets/92aa6182-4367-416a-999e-1fe0957e8a79" />
+<img width="1000" height="667" alt="image" src="https://github.com/user-attachments/assets/21a63f0a-c92f-409c-b808-1afbef3d489b" />
+
 ## Result
 The wafer identification parameters, basic dicing sequence, common dicing defects and appropriate preservation methods were studied and documented.
 
